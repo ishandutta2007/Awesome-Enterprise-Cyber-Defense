@@ -7,6 +7,7 @@
   <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-Cyber-Defense?style=flat-square&color=gold" alt="GitHub Stars" />
   <img src="https://img.shields.io/badge/Cybersecurity-Enterprise%20Defense-0ea5e9?style=flat-square&logo=shield&logoColor=white" alt="Enterprise Cyber Defense" />
   <img src="https://img.shields.io/badge/Open%20Source-SOC%20%26%20XDR-10b981?style=flat-square" alt="Open Source SOC & XDR" />
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </div>
 
 # 🛡️ Awesome Enterprise Cyber Defense
@@ -61,3 +62,20 @@ The global enterprise cybersecurity market is estimated at **$248B–$302B in 20
 15. **Velociraptor** [![Stars](https://img.shields.io/github/stars/Velocidex/velociraptor?style=social&color=white)](https://github.com/Velocidex/velociraptor/stargazers) — Advanced endpoint visibility, digital forensics, and incident response (DFIR) platform at enterprise scale.
 16. **TheHive** [![Stars](https://img.shields.io/github/stars/TheHive-Project/TheHive?style=social&color=white)](https://github.com/TheHive-Project/TheHive/stargazers) — Scalable, open-source Security Incident Response Platform (SIRP) for SOC case management.
 17. **BloodHound** [![Stars](https://img.shields.io/github/stars/SpecterOps/BloodHound?style=social&color=white)](https://github.com/SpecterOps/BloodHound/stargazers) — Active Directory and Azure attack-path mapping tool for identity security and lateral-movement defense.
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Cyber-Defense&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-Cyber-Defense&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Enterprise Cyber Defense**! If you found this list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new open-source tools
+- 📢 **Sharing** it with your security community
+
+☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
