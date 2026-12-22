@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1c" />
+      <stop offset="50%" stop-color="#111b2e" />
+      <stop offset="100%" stop-color="#091526" />
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00f2fe" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#00f2fe" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4facfe" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#4facfe" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1" opacity="0.5" />
+    </pattern>
+    <filter id="textShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#000000" flood-opacity="0.85" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+
+  <!-- Animated Background Orbs -->
+  <circle cx="220" cy="160" r="180" fill="url(#glowCyan)">
+    <animate attributeName="cx" values="200;260;200" dur="10s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="150;180;150" dur="8s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="980" cy="150" r="200" fill="url(#glowBlue)">
+    <animate attributeName="cx" values="980;920;980" dur="12s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="150;120;150" dur="9s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Animated Radar Rings (Background) -->
+  <g transform="translate(1030, 160)" opacity="0.35">
+    <circle cx="0" cy="0" r="55" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="8 6">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="20s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="0" cy="0" r="85" fill="none" stroke="#00f2fe" stroke-width="1" stroke-dasharray="12 10">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="28s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="0" cy="0" r="115" fill="none" stroke="#3b82f6" stroke-width="1" opacity="0.5" />
+  </g>
+
+  <!-- Animated Network Nodes (Background) -->
+  <g stroke="#38bdf8" stroke-width="1" opacity="0.25">
+    <line x1="80" y1="60" x2="180" y2="110" />
+    <line x1="180" y1="110" x2="120" y2="230" />
+    <line x1="120" y1="230" x2="230" y2="260" />
+    <circle cx="80" cy="60" r="4" fill="#00f2fe">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="3s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="180" cy="110" r="5" fill="#4facfe">
+      <animate attributeName="opacity" values="1;0.3;1" dur="4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="120" cy="230" r="4" fill="#38bdf8">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="3.5s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Foreground Shield Icon -->
+  <g transform="translate(572, 42)" filter="url(#textShadow)">
+    <path d="M28 4 L52 14 V32 C52 46 41 56 28 62 C15 56 4 46 4 32 V14 Z" fill="#0f172a" stroke="#38bdf8" stroke-width="2.5" />
+    <path d="M20 32 L26 38 L38 24" fill="none" stroke="#00f2fe" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+
+  <!-- Foreground Title & Subtitle (Always on Top) -->
+  <text x="600" y="155" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#ffffff" letter-spacing="0.5" filter="url(#textShadow)">
+    Awesome Enterprise Cyber Defense
+  </text>
+  <text x="600" y="198" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#cbd5e1" filter="url(#textShadow)">
+    Top Open-Source &amp; Enterprise SaaS Security Platforms for Modern SOCs
+  </text>
+
+  <!-- Foreground Feature Pills -->
+  <g transform="translate(600, 245)" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">
+    <rect x="-335" y="-16" width="150" height="30" rx="15" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+    <text x="-260" y="4" fill="#e2e8f0">EDR &amp; XDR</text>
+
+    <rect x="-165" y="-16" width="160" height="30" rx="15" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+    <text x="-85" y="4" fill="#e2e8f0">Cloud Security (CNAPP)</text>
+
+    <rect x="15" y="-16" width="155" height="30" rx="15" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+    <text x="92" y="4" fill="#e2e8f0">Threat Intelligence</text>
+
+    <rect x="190" y="-16" width="145" height="30" rx="15" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+    <text x="262" y="4" fill="#e2e8f0">SIEM &amp; NDR</text>
+  </g>
+</svg>
