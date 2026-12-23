@@ -4,7 +4,7 @@
 
 <div align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-Cyber-Defense?style=flat-square&color=gold" alt="GitHub Stars" />
+  <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-Cyber-Defense?style=flat-square&color=gold" alt="GitHub_Stars" />
   <img src="https://img.shields.io/badge/Cybersecurity-Enterprise%20Defense-0ea5e9?style=flat-square&logo=shield&logoColor=white" alt="Enterprise Cyber Defense" />
   <img src="https://img.shields.io/badge/Open%20Source-SOC%20%26%20XDR-10b981?style=flat-square" alt="Open Source SOC & XDR" />
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
@@ -43,7 +43,7 @@ The global enterprise cybersecurity market is estimated at **$248B–$302B in 20
 
 ## 🔓 Open-Source Enterprise Cyber Defense
 
-*Sorted by GitHub Stars (descending). Click any star badge to view the repository's stargazers.*
+*Sorted by GitHub_Stars (descending). Click any Stars_Badge to view the repository's stargazers.*
 
 1. **Trivy** [![Stars](https://img.shields.io/github/stars/aquasecurity/trivy?style=social&color=white)](https://github.com/aquasecurity/trivy/stargazers) — Comprehensive vulnerability, misconfiguration, secret, and SBOM scanner for containers, Kubernetes, and IaC (open-source alternative to **Wiz**).
 2. **Nuclei** [![Stars](https://img.shields.io/github/stars/projectdiscovery/nuclei?style=social&color=white)](https://github.com/projectdiscovery/nuclei/stargazers) — Fast, template-based vulnerability scanner for web apps, APIs, networks, and cloud assets.
